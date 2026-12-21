@@ -7,7 +7,7 @@ class opentrackiocppRecipe(ConanFile):
     version = "1.0.1"
     package_type = "library"
 
-    license = "MIT"
+    license = "Apache-2.0"
     author = "Mo-Sys Engineering Ltd"
     url = "<Package recipe repository url here, for issues about the package>"
     description = "A Cpp helper library for usage with the OpenTrackIO protocol."
